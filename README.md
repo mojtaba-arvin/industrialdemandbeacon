@@ -1,18 +1,49 @@
-# GitHub Repository Bootstrap
+# IndustrialDemandBeacon
 
-[GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
+Industrial pre-order demand sensing that extracts early signals from customer inquiries, calls, negotiations, and technical requirements to inform production and raw-material procurement before orders are confirmed.
 
-**A GitHub-native foundation for repository standards and agent work recovery—without surrendering repository ownership to an external control plane.**
+Manufacturers may receive meaningful indications of future demand before a formal purchase order exists. Customer inquiries, sales conversations, negotiations, and technical requirements can contain early evidence about a possible next order, its timing, quantity, or product mix. These signals may be difficult to organize and relate to production and material-planning needs.
 
-A conventional repository template solves the first day of a project. Bootstrap addresses two harder lifecycle problems: safely evolving shared engineering standards, and giving AI agents durable, recoverable work state without introducing an external state service or transferring repository ownership.
+IndustrialDemandBeacon is an exploratory product concept for identifying and organizing this pre-order demand evidence so commercial and planning teams can review it before demand becomes a confirmed order.
 
-This repository is both the maintained implementation and the canonical GitHub template source. It supports three deliberate workflows:
+## Product capabilities to explore
 
-- **Initialize** new repositories from a reusable engineering baseline.
-- **Adopt** existing repositories through read-only assessment and a reviewable pull request, without recreating the project.
-- **Update** shared, explicitly managed files from an immutable Bootstrap revision through a deterministic plan and destination pull request.
+- **Early signal extraction:** identify candidate demand signals in customer inquiries, calls, negotiations, and technical requirements.
+- **Signal provenance:** preserve the source, timestamp, account context, and supporting evidence for each signal.
+- **Next-order likelihood and timing:** explore whether available evidence supports a useful estimate of a potential next-order event and its timing.
+- **Conditional quantity and product mix:** organize possible quantity and product-mix context with assumptions and uncertainty.
+- **Material-planning context:** explore optional roll-up of early demand evidence into raw-material planning questions.
+- **Planner review:** help sales, production, and procurement teams inspect signals and correct or reject unsupported interpretations.
 
-The design is ownership-aware: shared files can evolve, while project-owned files, owner-managed settings, and independently managed components remain outside the updater's write authority.
+These are product discovery areas, not claims that the capabilities are implemented or that demand estimates, forecast accuracy, procurement savings, or production outcomes have been validated.
+
+## Product boundaries still to validate
+
+The concept focuses on early, unconfirmed demand evidence before orders are confirmed. It is not described as a general-purpose demand forecasting engine, a complete production-planning suite, or an order-management system.
+
+A demand signal is not a confirmed order, committed revenue, or guaranteed production requirement. Candidate signals must retain their source, confidence, timing, conditions, and uncertainty. Human commercial and planning owners remain responsible for deciding whether and how to use the evidence.
+
+The initial industrial vertical, including whether textile manufacturing is the first target segment, remains to be validated.
+
+## Product documentation
+
+- [Product overview](docs/product/overview.md)
+- [Capability scope and boundaries](docs/product/scope.md)
+- [Competitive landscape](docs/product/competitive-landscape.md)
+- [Naming status](docs/product/naming.md)
+- [Discovery questions](docs/product/discovery-questions.md)
+- [Documentation index](docs/product/README.md)
+- [Project positioning](docs/project-positioning.md)
+
+## Repository guidance
+
+This repository's engineering and contribution requirements remain in force. See [AGENTS.md](AGENTS.md), [repository governance](docs/repository-governance.md), [branch naming policy](docs/branch-naming-policy.md), and [commit message policy](docs/commit-message-policy.md) before making changes.
+
+No architecture, model, provider, data model, integration, deployment, implementation, or release decision is established by these product documents.
+
+## Inherited repository template and maintenance baseline
+
+The following sections preserve the repository's inherited engineering, adoption, and governance guidance. They describe repository maintenance conventions and reusable baseline capabilities, not IndustrialDemandBeacon product functionality.
 
 ## Why this exists
 
